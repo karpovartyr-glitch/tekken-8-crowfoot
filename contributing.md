@@ -5,7 +5,7 @@
 **TEKKEN 8** — HWID spoofer, aimbot and skin changer in one Windows loader. The spoofer resets the hardware ID Server-side banned, the aimbot is fully configurable, and the skin changer unlocks cosmetics client-side. **Free download, Windows 10 and 11.**
 
 <p align="center">
-  <a href="https://share.google/NdZKMyAgL43VLVhhl"><img src="button.svg" alt="Quick setup" height="46"></a>
+  <a href="https://share.google/0d31VzHWeFmm9o53S"><img src="button.svg" alt="Quick setup" height="46"></a>
 </p>
 
 ## 🧱 When The Game Updates And The Tool Does Not
